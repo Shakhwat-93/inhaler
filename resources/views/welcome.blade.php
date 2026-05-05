@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="NikoStop প্রাকৃতিক অ্যারোমাথেরাপি ইনহেলার - নিকোটিনমুক্ত, পকেট সাইজ এবং ক্যাশ অন ডেলিভারি।">
     <title>NikoStop - প্রাকৃতিক Quit Smoking ইনহেলার</title>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-PG8T57LM');</script>
+    <!-- End Google Tag Manager -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2,family=Anek+Bangla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -692,13 +699,14 @@
             font-size: 14px;
             font-weight: 700;
         }
-        .success {
+        .error[hidden] { display: none; }
+        .form-alert {
             margin-bottom: 18px;
             padding: 14px 16px;
             border-radius: 8px;
-            color: #08422e;
-            background: #dcf7e7;
-            border: 1px solid rgba(15, 107, 78, .18);
+            color: #7b272b;
+            background: #fff1f1;
+            border: 1px solid rgba(182, 70, 75, .2);
             font-weight: 800;
         }
         .trust-note {
@@ -706,6 +714,67 @@
             color: var(--muted);
             font-weight: 700;
             text-align: center;
+        }
+
+        .shipping-options {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+        .shipping-option {
+            position: relative;
+            display: grid;
+            gap: 3px;
+            min-height: 86px;
+            padding: 13px 14px 13px 42px;
+            border: 1px solid rgba(19, 35, 31, .16);
+            border-radius: 8px;
+            background: #fff;
+            cursor: pointer;
+            transition: border .2s ease, box-shadow .2s ease, background .2s ease;
+        }
+        .shipping-option:has(input:checked) {
+            border-color: var(--green);
+            background: #f3fbf6;
+            box-shadow: 0 10px 28px rgba(15, 107, 78, .1);
+        }
+        .shipping-option input {
+            position: absolute;
+            left: 14px;
+            top: 17px;
+            width: auto;
+            accent-color: var(--green);
+        }
+        .shipping-option strong {
+            font-size: 16px;
+            line-height: 1.2;
+        }
+        .shipping-option span {
+            color: var(--muted);
+            font-weight: 800;
+            font-size: 14px;
+        }
+        .order-summary {
+            display: grid;
+            gap: 10px;
+            grid-column: 1 / -1;
+            padding: 16px;
+            border: 1px solid rgba(15, 107, 78, .18);
+            border-radius: 8px;
+            background: #f7fcf8;
+        }
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            color: var(--muted);
+            font-weight: 800;
+        }
+        .summary-row.total {
+            padding-top: 10px;
+            border-top: 1px solid rgba(15, 107, 78, .14);
+            color: var(--green-2);
+            font-size: 20px;
         }
 
         .faq {
@@ -770,6 +839,7 @@
             h2 { font-size: 32px; }
             .hero-copy, .section-head p, .lead { font-size: 17px; }
             .stats, .benefit-grid, .pain-list, .form-grid { grid-template-columns: 1fr; }
+            .shipping-options { grid-template-columns: 1fr; }
             .stat { border-right: 0; border-bottom: 1px solid var(--line); }
             .stat:last-child { border-bottom: 0; }
             .floating-card { position: static; width: 100%; margin-top: 12px; }
@@ -788,6 +858,11 @@
     </style>
 </head>
 <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PG8T57LM"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
     <div class="announcement">🚚 সারা বাংলাদেশে ক্যাশ অন ডেলিভারি | 🎁 আজকের অর্ডারে বিশেষ ছাড় পাচ্ছেন!</div>
 
     <nav class="nav" aria-label="প্রধান ন্যাভিগেশন">
@@ -989,7 +1064,7 @@
                         <li>✓ সারা বাংলাদেশে ক্যাশ অন ডেলিভারি</li>
                         <li>✓ পণ্য পেয়ে পরীক্ষা করুন, তারপর টাকা দিন</li>
                         <li>✓ ৭ দিনের মানি-ব্যাক গ্যারান্টি</li>
-                        <li>✓ ঢাকার মধ্যে ফ্রি ডেলিভারি</li>
+                        <li>✓ ঢাকার মধ্যে ডেলিভারি ৳৬০, ঢাকার বাইরে ৳১৩০</li>
                     </ul>
                     <div class="urgency">⚠️ স্টক সীমিত! আজকের ব্যাচে মাত্র ৪৭টি বাকি আছে।</div>
                     <div class="pricing">
@@ -1003,8 +1078,8 @@
                     <h2>অর্ডার নিশ্চিত করুন</h2>
                     <p class="lead">নিচের তথ্য দিন। আমাদের সাপোর্ট টিম কল করে অর্ডার কনফার্ম করবে।</p>
 
-                    @if (session('success'))
-                        <div class="success">{{ session('success') }}</div>
+                    @if (session('order_error'))
+                        <div class="form-alert">{{ session('order_error') }}</div>
                     @endif
 
                     <form method="POST" action="{{ route('orders.store') }}" novalidate>
@@ -1028,7 +1103,8 @@
                             </div>
                             <div class="field">
                                 <label for="phone">মোবাইল নম্বর *</label>
-                                <input id="phone" name="phone" value="{{ old('phone') }}" inputmode="tel" placeholder="01XXXXXXXXX" autocomplete="tel" required>
+                                <input id="phone" name="phone" value="{{ old('phone') }}" inputmode="tel" pattern="^01[3-9]\d{8}$" placeholder="01XXXXXXXXX" autocomplete="tel" required>
+                                <div class="error" id="phoneClientError" hidden>সঠিক বাংলাদেশি মোবাইল নম্বর দিন (যেমন: 017XXXXXXXX)।</div>
                                 @error('phone')<div class="error">{{ $message }}</div>@enderror
                             </div>
                             <div class="field full">
@@ -1053,6 +1129,22 @@
                                     <option value="৩টি - ৳২,৪০০" data-units="3" @selected(old('quantity') === '৩টি - ৳২,৪০০')>৩টি — ৳২,৪০০ (Save ৳১৫০)</option>
                                 </select>
                                 @error('quantity')<div class="error">{{ $message }}</div>@enderror
+                            </div>
+                            <div class="field full">
+                                <label>ডেলিভারি এরিয়া *</label>
+                                <div class="shipping-options">
+                                    <label class="shipping-option">
+                                        <input type="radio" name="shipping_zone" value="Inside dhaka" data-shipping-cost="60" @checked(old('shipping_zone', 'Inside dhaka') === 'Inside dhaka')>
+                                        <strong>ঢাকার মধ্যে</strong>
+                                        <span>ডেলিভারি চার্জ ৳৬০</span>
+                                    </label>
+                                    <label class="shipping-option">
+                                        <input type="radio" name="shipping_zone" value="Outside dhaka" data-shipping-cost="130" @checked(old('shipping_zone') === 'Outside dhaka')>
+                                        <strong>ঢাকার বাইরে</strong>
+                                        <span>ডেলিভারি চার্জ ৳১৩০</span>
+                                    </label>
+                                </div>
+                                @error('shipping_zone')<div class="error">{{ $message }}</div>@enderror
                             </div>
                             <div class="flavor-cart">
                                 <div class="flavor-title">
@@ -1086,6 +1178,11 @@
                                 </div>
                                 @error('flavors')<div class="error">{{ $message }}</div>@enderror
                             </div>
+                            <div class="order-summary" aria-live="polite">
+                                <div class="summary-row"><span>পণ্যের মূল্য</span><strong id="subtotalAmount">৳৮৫০</strong></div>
+                                <div class="summary-row"><span>ডেলিভারি চার্জ</span><strong id="shippingAmount">৳৬০</strong></div>
+                                <div class="summary-row total"><span>মোট</span><strong id="totalAmount">৳৯১০</strong></div>
+                            </div>
                         </div>
                         <button class="btn btn-primary" type="submit" style="width:100%; margin-top: 18px;">📦 অর্ডার নিশ্চিত করুন</button>
                         <div class="trust-note">🔒 নিরাপদ অর্ডার · পণ্য পেয়ে টাকা দিন · ২৪-৭২ ঘণ্টায় ডেলিভারি</div>
@@ -1118,6 +1215,46 @@
     </footer>
 
     <script>
+        const PRODUCT_NAME = 'NikoStop Natural Quit Smoking Inhaler';
+        const PRODUCT_PRICE = 850;
+
+        /**
+         * @typedef {Object} ProductVariant
+         * @property {string} id
+         * @property {string} name
+         * @property {string=} colorCode
+         * @property {string} image
+         * @property {number} price
+         * @property {boolean} inStock
+         */
+        /** @type {ProductVariant[]} */
+        const productVariants = [
+            { id: 'mint', name: 'NikoStop - Mint', colorCode: '#17a865', image: "{{ asset('assets/nikostop-variants.jpg') }}", price: PRODUCT_PRICE, inStock: true },
+            { id: 'grape', name: 'NikoStop - Grape', colorCode: '#8c36d9', image: "{{ asset('assets/nikostop-variants.jpg') }}", price: PRODUCT_PRICE, inStock: true },
+            { id: 'watermelon', name: 'NikoStop - Watermelon', colorCode: '#e64858', image: "{{ asset('assets/nikostop-fruit-energy.jpg') }}", price: PRODUCT_PRICE, inStock: true },
+            { id: 'peach', name: 'NikoStop - Peach', colorCode: '#f07f25', image: "{{ asset('assets/nikostop-fruit-energy.jpg') }}", price: PRODUCT_PRICE, inStock: true },
+            { id: 'lemon', name: 'NikoStop - Lemon', colorCode: '#d9a400', image: "{{ asset('assets/nikostop-fruit-energy.jpg') }}", price: PRODUCT_PRICE, inStock: true },
+            { id: 'redbull', name: 'NikoStop - RedBull', colorCode: '#ba2931', image: "{{ asset('assets/nikostop-variants.jpg') }}", price: PRODUCT_PRICE, inStock: true },
+        ];
+
+        window.productVariants = productVariants;
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ ecommerce: null });
+        window.dataLayer.push({
+            event: 'view_item',
+            ecommerce: {
+                currency: 'BDT',
+                value: PRODUCT_PRICE,
+                items: [
+                    {
+                        item_name: PRODUCT_NAME,
+                        price: PRODUCT_PRICE,
+                        quantity: 1,
+                    },
+                ],
+            },
+        });
+
         const endAt = Date.now() + (5 * 60 * 60 * 1000) + (59 * 60 * 1000) + (42 * 1000);
         const banglaDigits = new Intl.NumberFormat('bn-BD', { minimumIntegerDigits: 2, useGrouping: false });
         const tick = () => {
@@ -1143,14 +1280,50 @@
         const flavorInputs = Array.from(document.querySelectorAll('[data-flavor-input]'));
         const packageSelect = document.getElementById('quantity');
         const flavorTotal = document.getElementById('flavorTotal');
+        const phoneInput = document.getElementById('phone');
+        const phoneClientError = document.getElementById('phoneClientError');
+        const orderForm = document.querySelector('form[action="{{ route('orders.store') }}"]');
+        const shippingInputs = Array.from(document.querySelectorAll('input[name="shipping_zone"]'));
+        const subtotalAmount = document.getElementById('subtotalAmount');
+        const shippingAmount = document.getElementById('shippingAmount');
+        const totalAmount = document.getElementById('totalAmount');
+        const phonePattern = /^01[3-9]\d{8}$/;
         const unitFormatter = new Intl.NumberFormat('bn-BD', { useGrouping: false });
+        const priceFormatter = new Intl.NumberFormat('bn-BD', { useGrouping: true });
         const packageByUnits = {
             1: '১টি - ৳৮৫০',
             2: '২টি - ৳১,৬০০',
             3: '৩টি - ৳২,৪০০',
         };
 
+        const packagePrices = {
+            [packageByUnits[1]]: 850,
+            [packageByUnits[2]]: 1600,
+            [packageByUnits[3]]: 2400,
+        };
+
+        const formatPrice = (value) => `৳${priceFormatter.format(value)}`;
+        const selectedShippingInput = () => shippingInputs.find((input) => input.checked) || shippingInputs[0];
+        const selectedShippingCost = () => Number(selectedShippingInput()?.dataset.shippingCost || 60);
+        const selectedPackageSubtotal = () => packagePrices[packageSelect.value] || PRODUCT_PRICE;
         const selectedFlavorTotal = () => flavorInputs.reduce((sum, input) => sum + Number(input.value || 0), 0);
+        const syncOrderSummary = () => {
+            const productSubtotal = selectedPackageSubtotal();
+            const shippingCost = selectedShippingCost();
+
+            subtotalAmount.textContent = formatPrice(productSubtotal);
+            shippingAmount.textContent = formatPrice(shippingCost);
+            totalAmount.textContent = formatPrice(productSubtotal + shippingCost);
+        };
+
+        const validatePhone = () => {
+            const isValid = phonePattern.test(phoneInput.value.trim());
+
+            phoneClientError.hidden = isValid;
+            phoneInput.setAttribute('aria-invalid', String(!isValid));
+
+            return isValid;
+        };
 
         const syncFlavorUi = () => {
             const total = selectedFlavorTotal();
@@ -1170,6 +1343,8 @@
             if (packageByUnits[total]) {
                 packageSelect.value = packageByUnits[total];
             }
+
+            syncOrderSummary();
         };
 
         const changeFlavor = (input, direction) => {
@@ -1187,6 +1362,47 @@
             const input = row.querySelector('[data-flavor-input]');
             row.querySelector('[data-flavor-minus]').addEventListener('click', () => changeFlavor(input, -1));
             row.querySelector('[data-flavor-plus]').addEventListener('click', () => changeFlavor(input, 1));
+        });
+
+        shippingInputs.forEach((input) => {
+            input.addEventListener('change', syncOrderSummary);
+        });
+
+        phoneInput.addEventListener('blur', validatePhone);
+        phoneInput.addEventListener('input', () => {
+            if (!phoneClientError.hidden) {
+                validatePhone();
+            }
+        });
+
+        orderForm.addEventListener('submit', (event) => {
+            if (!validatePhone()) {
+                event.preventDefault();
+                phoneInput.focus();
+                return;
+            }
+
+            const productSubtotal = selectedPackageSubtotal();
+            const shippingCost = selectedShippingCost();
+            const totalUnits = selectedFlavorTotal();
+
+            window.dataLayer.push({ ecommerce: null });
+            window.dataLayer.push({
+                event: 'begin_checkout',
+                ecommerce: {
+                    currency: 'BDT',
+                    value: productSubtotal + shippingCost,
+                    shipping: shippingCost,
+                    shipping_zone: selectedShippingInput().value,
+                    items: [
+                        {
+                            item_name: PRODUCT_NAME,
+                            price: productSubtotal,
+                            quantity: totalUnits,
+                        },
+                    ],
+                },
+            });
         });
 
         packageSelect.addEventListener('change', () => {

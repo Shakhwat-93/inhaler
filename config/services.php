@@ -22,6 +22,13 @@ return [
         'key' => env('RESEND_API_KEY'),
     ],
 
+    'supabase' => [
+        'url' => env('SUPABASE_URL'),
+        'anon_key' => env('SUPABASE_ANON_KEY'),
+        'orders_table' => env('SUPABASE_ORDERS_TABLE', 'orders'),
+        'verify_ssl' => filter_var(env('SUPABASE_VERIFY_SSL', true), FILTER_VALIDATE_BOOLEAN),
+    ],
+
     'ses' => [
         'key' => env('AWS_ACCESS_KEY_ID'),
         'secret' => env('AWS_SECRET_ACCESS_KEY'),
